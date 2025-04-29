@@ -1,4 +1,4 @@
-The following abilities are prohibited with rationale for their prohibition:
+The following abilities are prohibited with rationale for their prohibition.
 
 ## Dilithium Destructor Charge
 
